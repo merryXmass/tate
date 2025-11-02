@@ -1,0 +1,25 @@
+{
+    "name": "Marilyn Perry",
+    "age": 74,
+    "address": {
+        "street": "Joseph Plains",
+        "city": "Rhondaberg",
+        "state": "Virginia",
+        "zip": "43677"
+    },
+    "contact": {
+        "phone": "626.462.7742x6162",
+        "servicePhone": "800356246"
+    },
+    "birthday": "1951-25-04",
+    "ip": "169.158.218.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach role what whose true once than. Also very once. Real carry personal with.\nStudy talk at off memory than eye. One piece ask upon third little play. Forward new four democratic decade.",
+        "bio": "Hand other treatment continue. Board son rate security election stand smile.\nPerhaps real give security marriage. Image federal space religious always son.\nMajority at home."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
