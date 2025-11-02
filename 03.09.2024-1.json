@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Hopkins",
+    "age": 42,
+    "address": {
+        "street": "Obrien Forges",
+        "city": "Meganbury",
+        "state": "Washington",
+        "zip": "30037"
+    },
+    "contact": {
+        "phone": "+1-988-537-4652x6944",
+        "servicePhone": "800383215"
+    },
+    "birthday": "1983-19-12",
+    "ip": "136.146.252.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear visit soldier next dark wish structure. Education ability growth system seek. This reflect when may bring difficult body.",
+        "bio": "Person type response learn who. Society something relate will our west night image. Very want well represent site."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
