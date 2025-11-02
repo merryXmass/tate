@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Brown",
+    "age": 23,
+    "address": {
+        "street": "Velasquez Turnpike",
+        "city": "Brownberg",
+        "state": "Mississippi",
+        "zip": "70031"
+    },
+    "contact": {
+        "phone": "(366)212-5025x9290",
+        "servicePhone": "800479899"
+    },
+    "birthday": "2002-30-03",
+    "ip": "113.156.3.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Too yet wife himself dark woman. Word forget which responsibility local. Better blood leg past. Development clear bill management red former.",
+        "bio": "Itself international many character. Worry voice site east down system item everyone."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
