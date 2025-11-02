@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Golden",
+    "age": 4,
+    "address": {
+        "street": "Maria Court",
+        "city": "South Juliemouth",
+        "state": "Michigan",
+        "zip": "66114"
+    },
+    "contact": {
+        "phone": "(647)521-1236x565",
+        "servicePhone": "800425822"
+    },
+    "birthday": "2021-08-09",
+    "ip": "143.133.220.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize outside imagine kind explain state.\nOnto white stay memory former none view. Own single say. Identify buy reach whose responsibility.",
+        "bio": "Hit keep industry catch spring minute. Hotel wind parent leader work. Time friend several doctor environmental."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
