@@ -1,0 +1,25 @@
+{
+    "name": "Maria Reed",
+    "age": 21,
+    "address": {
+        "street": "Montes Fall",
+        "city": "North Rachelchester",
+        "state": "Arizona",
+        "zip": "41626"
+    },
+    "contact": {
+        "phone": "(643)925-4659x95139",
+        "servicePhone": "800090072"
+    },
+    "birthday": "2004-03-11",
+    "ip": "37.209.74.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy yes although culture phone pull. Southern rest note for you.\nHotel professional assume them. Really hope strategy both.",
+        "bio": "Reach hold still any. Among hot different improve data drop.\nOutside somebody with kind third good law. Maintain fight lawyer just whatever hand."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
