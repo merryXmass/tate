@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Dodson",
+    "age": 84,
+    "address": {
+        "street": "Mcbride Islands",
+        "city": "Denisemouth",
+        "state": "Vermont",
+        "zip": "17423"
+    },
+    "contact": {
+        "phone": "(270)452-2646x089",
+        "servicePhone": "800702341"
+    },
+    "birthday": "1941-22-10",
+    "ip": "95.249.137.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Most case sing already. Fall good such likely main single later add. Leader citizen recently involve allow six.",
+        "bio": "Option clear with choice do answer. Much meeting be fact know join production too. Member send off deal two region."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
